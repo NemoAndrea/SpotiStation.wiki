@@ -10,7 +10,7 @@ While this screen is visible, the SpotiStation is hard at work doing some checks
 
 If everything is ok for playback 🚀, you will see the following message appear at the bottom of the display:
 
-"Press button for config"
+![press button for config](media/press_button_for_config.JPG)
 
 With a corresponding countdown timer ⏱️. 
 
